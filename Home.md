@@ -28,9 +28,26 @@ This is a simple demo that you will be able to test online.
 
 You can also set up your own project version locally using dedicated containers.
 
+#### Deployment
+
+The easiest way to deploy every service is through containers. 
+This app requires both a Database (Redis), a backend (FastAPI) and a frontend (Streamlit).
+In order to deploy all of them, we would use the `docker-compose.yaml` file using the command:
+```bash
+docker compose up 
+```
+
+That should pop three docker containers, which you can check on the UI or using `docker ps`.
+
+![](imgs/container-screen.PNG)
+*Docker UI after using compose-up command*
+
 ## Functionalities
 
-🐠 In Progress 🐠
+Currently, the app provides a single functionality for creating mnemonics linking Mandarin words to similar-sounding English words. This *link* takes the form of a silly phrase mentioning both the translation of the Mandarin word and the close-sounding English word.
+
+![](imgs/streamlit.PNG)
+*Streamlit UI used for finding a mnemonic for the word: 苹果 (apple)*
 
 ***
 
