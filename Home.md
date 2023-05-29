@@ -40,6 +40,14 @@ You can also set up your own project version locally using dedicated containers.
 
 ## Sentence generation
 
+## Application
+
+### Streamlit
+
+### FastAPI
+
+### Redis
+
 
 ***
 
