@@ -12,23 +12,33 @@ Finding Mnemo is a project dedicated to helping you learn new languages using mn
 
 This section will help you with using the Finding Mnemo application. 
 
-## Streamlit Online Application
+## Access points
+
+### Streamlit Online Application
 
 You can find a running version of the application on Streamlit Community Cloud. 
 
 This is a simple demo that you will be able to test online.
 
-## Local run
+### Local run
 
 You can also set up your own project version locally using dedicated containers.
 
+## Functionalities
+
+🐠 In Progress 🐠
 
 ***
-
 
 # Technical Documentation
 
 🐠 In Progress 🐠
+
+## Pairing
+
+## Linking
+
+## Sentence generation
 
 
 ***
