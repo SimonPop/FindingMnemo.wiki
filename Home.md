@@ -39,7 +39,7 @@ docker compose up
 
 That should pop three docker containers, which you can check on the UI or using `docker ps`.
 
-![](imgs/container-screen.PNG)
+![container-screen](https://github.com/SimonPop/FindingMnemo/assets/31122549/8ed2c14a-98c8-453d-a47d-523aa768aca6)
 *Docker UI after using compose-up command*
 
 ## Functionalities
