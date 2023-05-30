@@ -89,7 +89,7 @@ It is a pretty simple `representation learning` application of [neural ranking](
 
 The module is developed using the [DocumentArray](https://github.com/docarray/docarray) framework from [JinaAI](https://jina.ai/), a specialist in neural searching.
 
-## Key-chain Linking
+## Key-Chain Linking
 
 In order to find a connection between two words, the first approach is to link them via a knowledge graph: find a path in that graph that links both of these words. 
 
