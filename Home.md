@@ -12,8 +12,6 @@ It relies on different methods to help you remember tricky words and ideas.
 
 # User Guide
 
-🐠 In Progress 🐠
-
 This section will help you with using the Finding Mnemo application. 
 
 ## Accessing the App
@@ -52,8 +50,6 @@ Currently, the app provides a single functionality for creating mnemonics linkin
 ***
 
 # Technical Documentation
-
-🐠 In Progress 🐠
 
 Three components are currently in development for this prototype:
 - __Pairing component__: Finding an English word sounding like a given Mandarin word.
@@ -124,8 +120,6 @@ A less effective approach, but a faster one is simply to start with a finite gra
 *Finding path from "Elephant" to "China" through restricted Wikipedia knowledge graph*
 
 ### Link prediction model
-
-🐠 In Progress 🐠
 
 ## Key-Phrase Generation
 
