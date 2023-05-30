@@ -76,7 +76,7 @@ This model relies on a transformer architecture applied on [IPA characters](http
 
 We use it to encode words to the embedding space discussed above and then use [euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance) to evaluate the phonetic distance between them.
 
-![](imgs/parallel_plot_pairing.PNG)
+![parallel_plot_pairing](https://github.com/SimonPop/FindingMnemo/assets/31122549/282c1cce-03d5-41dd-adca-ec25d5b85510)
 *Parallel plot of model's performance in contrast with some hyperparameters*
 
 ### Dataset
@@ -101,7 +101,7 @@ In order to find a connection between two words, the first approach is to link t
 
 We use Wikipedia as our knowledge graph: each page is a node, and links to other pages represent edges. (Wiktionary has been tried but seems less complete).
 
-![](imgs/path_finding.jpg)
+![path_finding](https://github.com/SimonPop/FindingMnemo/assets/31122549/016498de-649a-4bc2-81c0-82b9dcf8bb78)
 *Finding path from "Finding Nemo" to "China" through Wikipedia knowledge graph*
 
 The fullest approach using Wikipedia as our graph would be to find one of the shortest paths from one word to another. 
@@ -118,9 +118,9 @@ However, API calls still make the process very slow.
 
 ### Link prediction
 
-A less effective approach, but faster one is simply to start with a finite graph (e.g. a graph for all english words of our vocabulary) and simply find the word in the graph our input word is the closest from, and then compute the path in that graph to our final word instead of roaming Wikipedia to find the optimal path.
+A less effective approach, but a faster one is simply to start with a finite graph (e.g. a graph for all English words in our vocabulary) and simply find the word in the graph our input word is the closest from, and then compute the path in that graph to our final word instead of roaming Wikipedia to find the optimal path.
 
-![](imgs/link_prediction.jpg)
+![link_prediction](https://github.com/SimonPop/FindingMnemo/assets/31122549/2f91f715-a1c0-449a-9531-715d45359d38)
 *Finding path from "Elephant" to "China" through restricted Wikipedia knowledge graph*
 
 ### Link prediction model
@@ -138,6 +138,8 @@ Although very far from ideal, this is the current method used in the application
 [TODO]: Examples
 
 ## Application
+
+![flowchart](https://github.com/SimonPop/FindingMnemo/assets/31122549/07047bc2-3425-41fc-8e48-0db8dc05574a)
 
 ### Streamlit
 
