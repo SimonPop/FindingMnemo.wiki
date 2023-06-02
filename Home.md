@@ -147,6 +147,7 @@ Although very far from ideal, this is the current method used in the application
 
 # References
 
-🐠 In Progress 🐠
+- Richardson, T. W., Heisig, J. W. (2008). Remembering Simplified Hanzi 1: How Not to Forget the Meaning and Writing of Chinese Characters. United States: University of Hawaii Press.
+- Keytotext: https://github.com/gagan3012/keytotext
 
 
