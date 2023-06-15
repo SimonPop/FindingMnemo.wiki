@@ -44,7 +44,7 @@ That should pop three docker containers, which you can check on the UI or using 
 
 Currently, the app provides a single functionality for creating mnemonics linking Mandarin words to similar-sounding English words. This *link* takes the form of a silly phrase mentioning both the translation of the Mandarin word and the close-sounding English word.
 
-![streamlit](https://github.com/SimonPop/FindingMnemo/assets/31122549/7b214b89-f6c9-45f0-a8ff-1dd219ba6f66)
+![streamlit](https://github.com/SimonPop/FindingMnemo/assets/31122549/40a3d61f-24d5-44a5-9234-e46349a2b724)
 *Streamlit UI used for finding a mnemonic for the word: 苹果 (apple)*
 
 ***
