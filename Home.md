@@ -169,7 +169,7 @@ FastAPI is used as the backend library. It is used in the Docker version of the 
 
 ### Redis
 
-Redis is used only in the Docker version of the application to store the embeddings of candidate words. It could be useful if the pool of candidate was to grow, but can be replaced by an in-memory data storage like on the demo version. 
+Redis is used only in the Docker version of the application to [store the embeddings](https://docarray.jina.ai/advanced/document-store/redis/#redis) of candidate words. It could be useful if the pool of candidate was to grow, but can be replaced by an in-memory data storage like on the demo version. 
 
 ***
 
