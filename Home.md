@@ -159,15 +159,15 @@ These are the two reasons why the first approach is preferred in this applicatio
 
 ![flowchart](https://github.com/SimonPop/FindingMnemo/assets/31122549/07047bc2-3425-41fc-8e48-0db8dc05574a)
 
-### Streamlit
+### [Streamlit](https://streamlit.io/)
 
 Streamlit is used as a simple UI tool to present the application. A live demo can be found on the [cloud](https://finding-mnemo.streamlit.app/). 
 
-### FastAPI
+### [FastAPI](https://fastapi.tiangolo.com/lo/)
 
 FastAPI is used as the backend library. It is used in the Docker version of the application and could be used with a more developed UI framework. 
 
-### Redis
+### [Redis](https://redis.io/)
 
 Redis is used only in the Docker version of the application to [store the embeddings](https://docarray.jina.ai/advanced/document-store/redis/#redis) of candidate words. It could be useful if the pool of candidate was to grow, but can be replaced by an in-memory data storage like on the demo version. 
 
