@@ -20,7 +20,7 @@ This section will help you with using the Finding Mnemo application.
 
 You can find a running version of the application on Streamlit Community Cloud. 
 
-This is a simple demo that you will be able to test online.
+This is a [simple demo](https://finding-mnemo.streamlit.app/) that you will be able to test online.
 
 ### Local run
 
@@ -123,13 +123,37 @@ A less effective approach, but a faster one is simply to start with a finite gra
 
 ## Key-Phrase Generation
 
-The first and current approach to generate a key mnemonic idea and link the pair of previously matched words is to embed them in a single sentence.
+Another approach to generating mnemonics is to embed the keywords in the same sentence: a key-phrase.
 
-To do that, the [key-to-text](https://huggingface.co/gagan3012/k2t-base) model from HuggingFace has been tried.
+[Text generation](https://huggingface.co/tasks/text-generation) is a classic task, hyper-popularized thanks to the advent of LLMs. In our case, not only do we want to generate a sentence that makes sense, but we also need that sentence to contain certain words: our keywords.
+
+Two approaches have been tried in that direction.
+
+### Constrained key-phrase generation
+
+The approach that yielded the best results is called [guided text generation](https://huggingface.co/blog/constrained-beam-search). 
+
+In that approach, we use a regular text generation model, and add a constraint during inference, forcing words to appear in that predicted sentence. 
+
+The reason why it yields the best results is two-fold:
+1. We can use any Language model we want, including the most performant ones.
+2. The keywords are forced to appear by design, at 100%, although their placement might be unfortunate.
+
+In order to keep the application light, we are using [flan t5 (small)](https://huggingface.co/google/flan-t5-small) as our language model. 
 
 Although very far from ideal, this is the current method used in the application. Occasionally making sense, often giving absurd (but sometimes effective) results.
 
-[TODO]: Examples
+### Supervised key-phrase generation
+
+The alternative approach to generating a text that contains keywords is to incentivize the model to do that during training. For example, giving examples that use keywords as prompts, and a sentence containing these keywords as targets.
+
+The [key-to-text](https://huggingface.co/gagan3012/k2t-base) model from HuggingFace does exactly this.
+
+However, this is a soft constraint and the model does not necessarily respect it. It only has higher chances than a raw language model. 
+
+Moreover, the quality of the language model can be downgraded during the fine-tuning. 
+
+These are the two reasons why the first approach is preferred in this application
 
 ## Application
 
