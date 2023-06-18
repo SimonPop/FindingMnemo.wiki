@@ -161,10 +161,15 @@ These are the two reasons why the first approach is preferred in this applicatio
 
 ### Streamlit
 
+Streamlit is used as a simple UI tool to present the application. A live demo can be found on the [cloud](https://finding-mnemo.streamlit.app/). 
+
 ### FastAPI
+
+FastAPI is used as the backend library. It is used in the Docker version of the application and could be used with a more developed UI framework. 
 
 ### Redis
 
+Redis is used only in the Docker version of the application to store the embeddings of candidate words. It could be useful if the pool of candidate was to grow, but can be replaced by an in-memory data storage like on the demo version. 
 
 ***
 
