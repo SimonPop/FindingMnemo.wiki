@@ -58,7 +58,9 @@ Three components are currently in development for this prototype:
 
 ## Pairing
 
-To find a word that sounds like another, we want to use [levenshtein's distance](https://en.wikipedia.org/wiki/Levenshtein_distance) on the IPA spelling of words.
+This section is dedicated to finding words from a particular language (English) that sounds like words from another language (Mandarin). This can be linked to the concept of wordlikeliness: _"the extent to which a sound sequence is typical of words in a language"_. 
+
+To estimate a word's resemblance to another, we could use [levenshtein's distance](https://en.wikipedia.org/wiki/Levenshtein_distance) on the IPA spelling of words.
 
 However, this distance is very computation heavy and takes prohibitive time to run over a large number of words. 
 
